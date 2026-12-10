@@ -1,0 +1,1 @@
+{"name": "farhanbakht-plugins", "description": "FlowClaw AI plugins for Claude Code", "owner": {"name": "Farhan Bakht"}, "plugins": [{"name": "flowclaw-starter", "source": "./plugins/flowclaw-starter", "description": "Starter plugin from FlowClaw AI"}]}
