@@ -1,0 +1,9 @@
+{
+  "name": "land-comps",
+  "description": "Vacant land comparable-sales report: strict comp rules plus six due-diligence checks per parcel",
+  "version": "1.0.0",
+  "author": { "name": "Farhan Bakht" },
+  "homepage": "https://flowclawai.com",
+  "repository": "https://github.com/farhanbakht/flowclaw-marketplace",
+  "license": "MIT"
+}
