@@ -1,1 +1,19 @@
-{"name": "farhanbakht-plugins", "description": "FlowClaw AI plugins for Claude Code", "owner": {"name": "Farhan Bakht"}, "plugins": [{"name": "flowclaw-starter", "source": "./plugins/flowclaw-starter", "description": "Starter plugin from FlowClaw AI"}]}
+{
+  "name": "farhanbakht-plugins",
+  "description": "FlowClaw AI plugins for Claude Code",
+  "owner": {
+    "name": "Farhan Bakht"
+  },
+  "plugins": [
+    {
+      "name": "flowclaw-starter",
+      "source": "./plugins/flowclaw-starter",
+      "description": "Starter plugin from FlowClaw AI"
+    },
+    {
+      "name": "land-comps",
+      "source": "./plugins/land-comps",
+      "description": "Vacant land comparable-sales report with six due-diligence checks per parcel"
+    }
+  ]
+}
